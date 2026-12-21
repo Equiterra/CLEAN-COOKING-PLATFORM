@@ -3,7 +3,15 @@
 ## Overview
 This platform structures clean cooking projects as scalable climate finance infrastructure.
 
-Initial deployment: Guinea (100,000 households), with expansion into Senegal and Ivory Coast.
+## Status
+
+No deployment is operating under this platform yet. Status by market:
+
+- **Côte d'Ivoire (Bouaké):** the live development track. The national designated authority has issued an eligibility letter for the project. Programme design, pilot structure and financing are in discussion with partners. No financing, offtake or authorization agreement has been signed.
+- **Guinea:** on hold. An earlier version of this page named Guinea as the first deployment. That is no longer the case.
+- **Other West African markets:** to be assessed after the Bouaké pilot.
+
+This page describes an architecture and a development status. It is not an offer of credits or of securities, and no volume or household figure should be read as a commitment.
 
 ## Architecture
 - Deployment Layer (ICS distribution)
